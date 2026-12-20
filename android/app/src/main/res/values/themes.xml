@@ -1,0 +1,11 @@
+<resources>
+    <style name="Theme.CivicConnect" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/gov_navy</item>
+        <item name="colorPrimaryVariant">@color/gov_navy_light</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/karnataka_gold</item>
+        <item name="colorSecondaryVariant">@color/karnataka_gold</item>
+        <item name="colorOnSecondary">@color/gov_navy</item>
+        <item name="android:statusBarColor">@color/gov_navy</item>
+    </style>
+</resources>

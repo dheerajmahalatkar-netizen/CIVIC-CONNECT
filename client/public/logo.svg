@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <!-- CivicConnect 2.0 Karnataka Smart Governance Emblem -->
+  <defs>
+    <linearGradient id="govNavy" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F2137"/>
+      <stop offset="100%" stop-color="#142B4A"/>
+    </linearGradient>
+  </defs>
+  <rect width="48" height="48" rx="12" fill="url(#govNavy)"/>
+  <!-- Karnataka dual color accent border top/bottom -->
+  <path d="M4 14 Q4 4 14 4 L34 4 Q44 4 44 14" stroke="#D32F2F" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  <path d="M4 34 Q4 44 14 44 L34 44 Q44 44 44 34" stroke="#FFB703" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  <!-- Civic Shield with Ashoka Chakra Spoke Geometry -->
+  <path d="M24 10 L14 16 V27 C14 34 24 39 24 39 C24 39 34 34 34 27 V16 L24 10 Z" stroke="#FFB703" stroke-width="2.2" stroke-linejoin="round" fill="#142B4A"/>
+  <circle cx="24" cy="24" r="4.5" fill="#0D9488" stroke="#FFFFFF" stroke-width="1.2"/>
+  <path d="M24 15 V19.5 M24 28.5 V33 M16.5 21.5 L19.5 24 M28.5 24 L31.5 26.5 M16.5 26.5 L19.5 24 M28.5 24 L31.5 21.5" stroke="#38BDF8" stroke-width="1.6" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 420" fill="none">
+  <!-- Authentic Lion Capital of Ashoka (State Emblem of India) Institutional Rendering -->
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E2B143"/>
+      <stop offset="50%" stop-color="#C59325"/>
+      <stop offset="100%" stop-color="#9C6F12"/>
+    </linearGradient>
+    <linearGradient id="deepGold" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F7D479"/>
+      <stop offset="100%" stop-color="#A57416"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Central Lion -->
+  <g fill="url(#deepGold)" stroke="#74510B" stroke-width="1.2">
+    <!-- Mane and Head -->
+    <path d="M150 25 C132 25 120 40 120 58 C115 58 110 65 110 75 C105 85 106 102 112 115 C118 128 128 140 134 150 L166 150 C172 140 182 128 188 115 C194 102 195 85 190 75 C190 65 185 58 180 58 C180 40 168 25 150 25 Z"/>
+    <!-- Face details -->
+    <ellipse cx="140" cy="70" rx="4" ry="5" fill="#422904"/>
+    <ellipse cx="160" cy="70" rx="4" ry="5" fill="#422904"/>
+    <!-- Snout & Nose -->
+    <path d="M145 76 L155 76 L150 84 Z" fill="#422904"/>
+    <!-- Whiskers & Mouth -->
+    <path d="M140 92 Q150 98 160 92" stroke="#422904" stroke-width="2" fill="none"/>
+    <path d="M142 98 Q150 106 158 98" stroke="#422904" stroke-width="1.8" fill="#FFFFFF"/>
+    <!-- Chest / Torso -->
+    <path d="M132 150 C130 170 135 195 137 215 L163 215 C165 195 170 170 168 150 Z" fill="url(#goldGrad)"/>
+    <!-- Forelegs -->
+    <rect x="133" y="195" width="12" height="60" rx="4"/>
+    <rect x="155" y="195" width="12" height="60" rx="4"/>
+    <!-- Paws with claws -->
+    <path d="M130 255 C130 250 148 250 148 255 L148 260 L130 260 Z"/>
+    <path d="M152 255 C152 250 170 250 170 255 L170 260 L152 260 Z"/>
+  </g>
+
+  <!-- Left Lion (Profile facing Left) -->
+  <g fill="url(#deepGold)" stroke="#74510B" stroke-width="1.2">
+    <!-- Mane & Head -->
+    <path d="M124 45 C110 40 92 48 84 62 C76 75 74 95 78 112 C82 125 90 136 102 144 C112 150 122 152 128 152 L128 125 C122 118 116 105 116 95 C116 85 120 75 124 70 Z"/>
+    <!-- Eye & Snout -->
+    <circle cx="90" cy="74" r="3.5" fill="#422904"/>
+    <path d="M80 82 L88 84 L82 89 Z" fill="#422904"/>
+    <path d="M78 94 Q85 96 90 92" stroke="#422904" stroke-width="1.5" fill="none"/>
+    <!-- Left Foreleg -->
+    <path d="M102 165 C96 185 92 215 92 255 L106 255 C108 220 114 190 120 165 Z" fill="url(#goldGrad)"/>
+    <path d="M90 255 C90 250 108 250 108 255 L108 260 L90 260 Z"/>
+  </g>
+
+  <!-- Right Lion (Profile facing Right) -->
+  <g fill="url(#deepGold)" stroke="#74510B" stroke-width="1.2">
+    <!-- Mane & Head -->
+    <path d="M176 45 C190 40 208 48 216 62 C224 75 226 95 222 112 C218 125 210 136 198 144 C188 150 178 152 172 152 L172 125 C178 118 184 105 184 95 C184 85 180 75 176 70 Z"/>
+    <!-- Eye & Snout -->
+    <circle cx="210" cy="74" r="3.5" fill="#422904"/>
+    <path d="M220 82 L212 84 L218 89 Z" fill="#422904"/>
+    <path d="M222 94 Q215 96 210 92" stroke="#422904" stroke-width="1.5" fill="none"/>
+    <!-- Right Foreleg -->
+    <path d="M198 165 C204 185 208 215 208 255 L194 255 C192 220 186 190 180 165 Z" fill="url(#goldGrad)"/>
+    <path d="M192 255 C192 250 210 250 210 255 L210 260 L192 260 Z"/>
+  </g>
+
+  <!-- Circular Abacus Drum -->
+  <rect x="55" y="260" width="190" height="42" rx="4" fill="url(#deepGold)" stroke="#74510B" stroke-width="2"/>
+
+  <!-- Dharma Chakra (Ashoka Chakra in Center of Abacus) -->
+  <g transform="translate(150, 281)">
+    <circle cx="0" cy="0" r="16" stroke="#142B4A" stroke-width="2.2" fill="#FFFFFF"/>
+    <circle cx="0" cy="0" r="3.5" fill="#142B4A"/>
+    <!-- 24 Spokes -->
+    <path d="M0 -16 L0 16 M-16 0 L16 0 M-11.3 -11.3 L11.3 11.3 M-11.3 11.3 L11.3 -11.3 M-14.8 -6.1 L14.8 6.1 M-14.8 6.1 L14.8 -6.1 M-6.1 -14.8 L6.1 14.8 M-6.1 14.8 L6.1 -14.8" stroke="#142B4A" stroke-width="1"/>
+  </g>
+
+  <!-- Galloping Horse on Left side of Abacus -->
+  <g transform="translate(85, 273) scale(0.65)" fill="#5C3B02">
+    <path d="M5 18 C10 14 18 10 24 14 C30 18 32 26 28 30 C24 34 16 32 10 30 C5 36 2 40 -4 40 L-2 30 C-6 28 -12 24 -10 18 C-8 12 0 10 5 18 Z"/>
+    <circle cx="26" cy="12" r="4"/>
+  </g>
+
+  <!-- Bull on Right side of Abacus -->
+  <g transform="translate(205, 273) scale(0.65)" fill="#5C3B02">
+    <path d="M-5 18 C-10 14 -18 10 -24 14 C-30 18 -32 26 -28 30 C-24 34 -16 32 -10 30 C-5 36 -2 40 4 40 L2 30 C6 28 12 24 10 18 C8 12 0 10 -5 18 Z"/>
+    <circle cx="-26" cy="12" r="4.5"/>
+  </g>
+
+  <!-- Inverted Bell-shaped Lotus Base -->
+  <path d="M70 302 C90 322 110 328 150 328 C190 328 210 322 230 302 L240 310 C215 338 185 344 150 344 C115 344 85 338 60 310 Z" fill="url(#deepGold)" stroke="#74510B" stroke-width="1.8"/>
+
+  <!-- Plinth Pedestal Base -->
+  <rect x="40" y="342" width="220" height="22" rx="3" fill="url(#goldGrad)" stroke="#74510B" stroke-width="1.5"/>
+
+  <!-- Motto: "सत्यमेव जयते" (Satyameva Jayate) in Devanagari Script -->
+  <text x="150" y="395" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Mangal', 'Arial Unicode MS', serif" font-weight="800" font-size="24" fill="#0F2137" letter-spacing="3">सत्यमेव जयते</text>
+</svg>

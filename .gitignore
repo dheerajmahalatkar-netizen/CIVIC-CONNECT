@@ -1,0 +1,92 @@
+# ==============================================================================
+# CivicConnect 2.0 - Production Git Exclusions
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# 1. Environment & Sensitive Credentials (NEVER COMMIT)
+# ------------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.key
+*.pkcs12
+*.pfx
+*.p12
+service-account*.json
+firebase-adminsdk*.json
+*service_account*.json
+*service-account*.json
+supabase-keys*.json
+
+# ------------------------------------------------------------------------------
+# 2. Node.js Dependencies & Build Artifacts
+# ------------------------------------------------------------------------------
+node_modules/
+*/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+dist/
+*/dist/
+build/
+*/build/
+.cache/
+.vite/
+
+# ------------------------------------------------------------------------------
+# 3. Python Virtual Environments & Bytecode
+# ------------------------------------------------------------------------------
+__pycache__/
+*/__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+.venv*/
+*/.venv/
+*/.venv*/
+env/
+venv/
+ENV/
+*.egg-info/
+.pytest_cache/
+
+# ------------------------------------------------------------------------------
+# 4. Android Studio & Gradle Artifacts
+# ------------------------------------------------------------------------------
+.gradle/
+*/.gradle/
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+android/*.iml
+android/app/*.iml
+android/captures/
+android/.externalNativeBuild/
+android/.cxx/
+*.apk
+*.aab
+
+# ------------------------------------------------------------------------------
+# 5. Editor, IDE & System Temporary Files
+# ------------------------------------------------------------------------------
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.log
+*.tmp
+*.bak
+Screenshot*.png

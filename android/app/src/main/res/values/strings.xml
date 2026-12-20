@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">CivicConnect</string>
+    <string name="notification_channel_name">Civic Grievance Alerts</string>
+    <string name="notification_channel_desc">Real-time alerts for Ward Councillors and Concerned Department Officers (CDO)</string>
+</resources>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <!-- Karnataka CivicConnect Institutional Crest -->
+  <defs>
+    <linearGradient id="knFlag" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#D32F2F"/>
+      <stop offset="48%" stop-color="#D32F2F"/>
+      <stop offset="52%" stop-color="#FFB703"/>
+      <stop offset="100%" stop-color="#FFB703"/>
+    </linearGradient>
+    <linearGradient id="navyCrest" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F2137"/>
+      <stop offset="100%" stop-color="#142B4A"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Karnataka Flag Ribbon Border -->
+  <circle cx="60" cy="60" r="56" stroke="url(#knFlag)" stroke-width="6" fill="#FFFFFF"/>
+  <circle cx="60" cy="60" r="49" fill="url(#navyCrest)"/>
+
+  <!-- Golden Institutional Star & Gear Border -->
+  <circle cx="60" cy="60" r="44" stroke="#FFB703" stroke-width="1.5" stroke-dasharray="3 3"/>
+
+  <!-- Gandaberunda / Civic Shield Motif -->
+  <path d="M60 26 L76 36 L76 58 C76 72 60 84 60 84 C60 84 44 72 44 58 L44 36 Z" fill="#FFB703" stroke="#FFF" stroke-width="1"/>
+  
+  <!-- Central Civic City Hub & Dharma Spoke -->
+  <circle cx="60" cy="54" r="8" fill="#0F2137"/>
+  <circle cx="60" cy="54" r="4" fill="#FFB703"/>
+  
+  <!-- Radiating Civic Network Nodes -->
+  <circle cx="50" cy="45" r="2.5" fill="#FFFFFF"/>
+  <circle cx="70" cy="45" r="2.5" fill="#FFFFFF"/>
+  <circle cx="60" cy="68" r="2.5" fill="#FFFFFF"/>
+  <line x1="60" y1="54" x2="50" y2="45" stroke="#FFFFFF" stroke-width="1.5"/>
+  <line x1="60" y1="54" x2="70" y2="45" stroke="#FFFFFF" stroke-width="1.5"/>
+  <line x1="60" y1="54" x2="60" y2="68" stroke="#FFFFFF" stroke-width="1.5"/>
+
+  <!-- Karnataka Red/Gold Starlet -->
+  <circle cx="60" cy="20" r="3.5" fill="#D32F2F" stroke="#FFB703" stroke-width="1"/>
+</svg>

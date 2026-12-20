@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: civicconnect-ai-service
+    runtime: docker
+    rootDir: ai-service
+    dockerfilePath: ./Dockerfile
+    # NOTE: CLIP ViT-B/32 + PyTorch CPU commits ~1.36 GB virtual/private memory (560 MB active RSS).
+    # Use a plan with >= 2 GB RAM (e.g. Render Standard, Railway Hobby/Pro, or Hugging Face Spaces Free 16GB).
+    plan: standard
+    healthCheckPath: /health
+    envVars:
+      - key: PORT
+        value: "8000"
+      - key: TORCH_NUM_THREADS
+        value: "2"
+      - key: CIVIC_AI_CONFIDENCE_THRESHOLD
+        value: "0.28"
+      - key: MAX_IMAGE_BYTES
+        value: "8388608"
+      - key: ENABLE_AUTHENTICITY_DETECTOR
+        value: "true"
+      - key: ALLOWED_ORIGINS
+        sync: false

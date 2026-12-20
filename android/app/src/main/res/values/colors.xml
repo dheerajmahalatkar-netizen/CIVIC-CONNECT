@@ -1,0 +1,8 @@
+<resources>
+    <color name="gov_navy">#0F2137</color>
+    <color name="gov_navy_light">#1D3557</color>
+    <color name="karnataka_gold">#FFB703</color>
+    <color name="karnataka_red">#D32F2F</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>
