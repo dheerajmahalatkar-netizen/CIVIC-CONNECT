@@ -7,7 +7,7 @@
 
 ## ⚡ 1-Click Cloud Deployment
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fdheerajmahalatkar-netizen%2FCIVIC-CONNECT&env=VITE_SUPABASE_URL,VITE_SUPABASE_ANON_KEY,VITE_AI_API_URL&envDescription=Optional%20Supabase%20credentials%20and%20deployed%20AI%20Microservice%20URL)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fdheerajmahalatkar-netizen%2FCIVIC-CONNECT)
 [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/dheerajmahalatkar-netizen/CIVIC-CONNECT)
 
 - **Vercel (Frontend + `/api/chat` & `/api/send-push`):** Uses root [`vercel.json`](vercel.json). The **NAMMA SEVA AI** chatbot works out-of-the-box via `/api/chat` even without a separate Python server.
